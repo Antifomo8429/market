@@ -1,12 +1,12 @@
 {
  "market": {
-  "data_date": "2026-12-24",
-  "source_updated": "2026-12-25 19:36",
+  "data_date": "2026-12-28",
+  "source_updated": "2026-12-28 19:38",
   "page": "market.html"
  },
  "cb": {
   "data_date": "2026-12-24",
-  "source_updated": "2026-12-24 20:23",
+  "source_updated": "2026-12-25 20:29",
   "page": "cb.html"
  },
  "avwap": {
